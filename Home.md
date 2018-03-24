@@ -25,17 +25,17 @@ B002 | Schaltaktor 4-fach,16A, REG | switch           | Switch           |      
 B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |            | #15     | Can be tested by me |  |  |  |           
 900C | Schaltaktor 1-fach          | switch           | Switch           |            | na      |  |  |  |  |       
 9010 | Schaltaktor 2-fach          | switch           | Switch           |            | na      |  |  |  |  |        
-4000 | Schaltgruppe                | switch           | Switch           |            | na      |OK  |  |  |  |       
+4000 | Schaltgruppe                | switch           | Switch           |            | na      |OK|  |  |  |       
 1004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |  |  |  |  |    
 |    |                             |                  | Switch on/off    |            | na      |  |  |  |  |    
 |    |                             |                  | Switch eco       |            | na      |  |  |  |  |    
 9004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |  |  |  |  |    
 |    |                             |                  | Switch on/off    |            | na      |  |  |  |  |   
 |    |                             |                  | Switch eco       |            | na      |  |  |  |  |   
-4800 | Szene                       | scene            | Switch on/off    |            | OK      | OK |  |  |  |       
-101C | Dimmer 4x                   | dimmer           | Activate         |            | na      |  |  |  |  |    
-|    |                             |                  | Fading           |            | na      |  |  |  |  |    
-|    |                             |                  | Dimmer value     |            | na      |  |  |  |  |    
+4800 | Szene                       | scene            | Switch on/off    |            | OK      |OK|  |  |  |       
+101C | Dimmer 4x                   | dimmer           | Activate         |            | na      |OK|  |  |  |    
+|    |                             |                  | Fading           |            | na      |OK|  |  |  |    
+|    |                             |                  | Dimmer value     |            | na      |OK|  |  |  |    
 1021 | Dimmer 4x                   | dimmer           | Activate         |            | na      |  |  |  |  |    
 |    |                             |                  | Fading           |            | na      |  |  |  |  |    
 |    |                             |                  | Dimmer value     |            | na      |  |  |  |  |    
