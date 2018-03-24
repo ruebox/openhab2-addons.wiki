@@ -14,11 +14,11 @@ Best
 
 DeviceId     | Description         | thing type       |channel           |            |  ruebox |lucurus |? |? |? |
 ------------ | -------------       | ---              |---               | ---        | ---     | -| -| -| -| 
-B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |            | OK      |  |  |  |  |  
-|    |                             |                  | Shutter complete |            | OK      |  |  |  |  |  
+B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |            | OK      |NOK Up:Down works, but STOP doesn't, maybe because I have a roller shutter, not window blind|  |  |  |  
+|    |                             |                  | Shutter complete |            | OK      |OK|  |  |  |  
 1013 | Jalousieaktor 1-fach, REG   | raffstore        | Shutter stepwise |            | na      |  |  |  |  |       
 |    |                             |                  | Shutter complete |            | na      |  |  |  |  |  
-4001 | Jalousiegruppe              | raffstore        | Shutter stepwise |            | OK      |NOK Up:Down works, but STOP doesn't|  |  |  |       
+4001 | Jalousiegruppe              | raffstore        | Shutter stepwise |            | OK      |NOK Up:Down works, but STOP doesn't, maybe because I have a roller shutter, not window blind|  |  |  |       
 |    |                             |                  | Shutter complete |            | OK      |OK|  |  |  | 
 1014 | Hue Schaltaktor             | switch           | Switch           |            | na      |  |  |  |  |       
 B002 | Schaltaktor 4-fach,16A, REG | switch           | Switch           |            | na      |  |  |  |  |       
@@ -51,4 +51,3 @@ B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |      
 10C0 | Hue dimmer                  | dimmer           | Activate         |            | na      |  |  |  |  |    
 |    |                             |                  | Fading           |            | na      |  |  |  |  |    
 |    |                             |                  | Dimmer value     |            | na      |  |  |  |  |    
-
