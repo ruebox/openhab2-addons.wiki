@@ -1,13 +1,14 @@
 
 Dear supporters!
 
-Thanks a lot for testing the freeAtHome binding. To get a proper overview which devices are not properly supported (yet) please enter your testing results to the table below. 
+Thanks a lot for testing the freeAtHome binding. To get a proper overview which devices are not properly supported (yet) please enter your testing results in the table below. 
 If you are not listed please add your name.
 
 Possible values:
 * OK: Working as expected (no feedback from freeAtHome supported right now)
 * NOK: Please add an issue and provide the name of the thing that is not working. The deviceID is encoded within the thing name.
 * na: not applicable as can not be tested
+* test: can be tested once implemented 
 
 Thanks a lot for your support.
 Best
@@ -22,7 +23,7 @@ B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |      
 |    |                             |                  | Shutter complete |            | OK      |OK|  |  |  | 
 1014 | Hue Schaltaktor             | switch           | Switch           |            | na      |  |  |  |  |       
 B002 | Schaltaktor 4-fach,16A, REG | switch           | Switch           |            | na      |  |  |  |  |       
-B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |            | #15     | Can be tested by me |  |  |  |           
+B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |            | #15     |test|  |  |  |           
 900C | Schaltaktor 1-fach          | switch           | Switch           |            | na      |  |  |  |  |       
 9010 | Schaltaktor 2-fach          | switch           | Switch           |            | na      |  |  |  |  |        
 4000 | Schaltgruppe                | switch           | Switch           |            | na      |OK|  |  |  |       
