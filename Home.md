@@ -51,4 +51,5 @@ B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |      
 |    |                             |                  | Dimmer value     |            | na      |  |  |  |  |    
 10C0 | Hue dimmer                  | dimmer           | Activate         |            | na      |  |  |  |  |    
 |    |                             |                  | Fading           |            | na      |  |  |  |  |    
-|    |                             |                  | Dimmer value     |            | na      |  |  |  |  |    
+|    |                             |                  | Dimmer value     |            | na      |  |  |  |  |
+4A00 | Zeitprogrammaktor           | dummy item       |                  |            |         |test|  |  |  |
