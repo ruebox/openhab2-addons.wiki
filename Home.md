@@ -17,39 +17,48 @@ DeviceId     | Description         | thing type       |channel           |      
 ------------ | -------------       | ---              |---               | ---        | ---     | -| -| -| -| 
 B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |            | OK      |NOK Up:Down works, but STOP doesn't, maybe because I have a roller shutter, not window blind|  |  |  |  
 |    |                             |                  | Shutter complete |            | OK      |OK|  |  |  |  
-1013 | Jalousieaktor 1-fach, REG   | raffstore        | Shutter stepwise |            | na      |  |  |  |  |       
-|    |                             |                  | Shutter complete |            | na      |  |  |  |  |  
+1013 | Jalousieaktor 1-fach, REG   | raffstore        | Shutter stepwise |            | na      |na|  |  |  |       
+|    |                             |                  | Shutter complete |            | na      |na|  |  |  |  
 4001 | Jalousiegruppe              | raffstore        | Shutter stepwise |            | OK      |NOK Up:Down works, but STOP doesn't, maybe because I have a roller shutter, not window blind|  |  |  |       
 |    |                             |                  | Shutter complete |            | OK      |OK|  |  |  | 
-1014 | Hue Schaltaktor             | switch           | Switch           |            | na      |  |  |  |  |       
-B002 | Schaltaktor 4-fach,16A, REG | switch           | Switch           |            | na      |  |  |  |  |       
+1014 | Hue Schaltaktor             | switch           | Switch           |            | na      |na|  |  |  |       
+B002 | Schaltaktor 4-fach,16A, REG | switch           | Switch           |            | na      |na|  |  |  |       
 B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |            | #15     |test|  |  |  |           
-900C | Schaltaktor 1-fach          | switch           | Switch           |            | na      |  |  |  |  |       
-9010 | Schaltaktor 2-fach          | switch           | Switch           |            | na      |  |  |  |  |        
+900C | Schaltaktor 1-fach          | switch           | Switch           |            | na      |na|  |  |  |       
+9010 | Schaltaktor 2-fach          | switch           | Switch           |            | na      |na|  |  |  |        
 4000 | Schaltgruppe                | switch           | Switch           |            | na      |OK|  |  |  |       
 1004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |OK, but when you type in 19,5 it is correctly transmitted but OpenHAB shows 20 instead of 19,5|  |  |  |    
 |    |                             |                  | Switch on/off    |            | na      |OK|  |  |  |    
 |    |                             |                  | Switch eco       |            | na      |OK|  |  |  |    
-9004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |  |  |  |  |    
-|    |                             |                  | Switch on/off    |            | na      |  |  |  |  |   
-|    |                             |                  | Switch eco       |            | na      |  |  |  |  |   
+9004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |na|  |  |  |    
+|    |                             |                  | Switch on/off    |            | na      |na|  |  |  |   
+|    |                             |                  | Switch eco       |            | na      |na|  |  |  |   
 4800 | Szene                       | scene            | Switch on/off    |            | OK      |OK|  |  |  |       
 101C | Dimmer 4x                   | dimmer           | Activate         |            | na      |OK|  |  |  |    
 |    |                             |                  | Fading           |            | na      |OK|  |  |  |    
 |    |                             |                  | Dimmer value     |            | na      |OK|  |  |  |    
-1021 | Dimmer 4x                   | dimmer           | Activate         |            | na      |  |  |  |  |    
-|    |                             |                  | Fading           |            | na      |  |  |  |  |    
-|    |                             |                  | Dimmer value     |            | na      |  |  |  |  |    
-901C | Dimmer 4x                   | dimmer           | Activate         |            | na      |  |  |  |  |    
-|    |                             |                  | Fading           |            | na      |  |  |  |  |    
-|    |                             |                  | Dimmer value     |            | na      |  |  |  |  |    
-9017 | Dimmer 1x                   | dimmer           | Activate         |            | na      |  |  |  |  |    
-|    |                             |                  | Fading           |            | na      |  |  |  |  |    
-|    |                             |                  | Dimmer value     |            | na      |  |  |  |  |    
-9019 | Dimmer 2/1                  | dimmer           | Activate         |            | na      |  |  |  |  |    
-|    |                             |                  | Fading           |            | na      |  |  |  |  |    
-|    |                             |                  | Dimmer value     |            | na      |  |  |  |  |    
-10C0 | Hue dimmer                  | dimmer           | Activate         |            | na      |  |  |  |  |    
-|    |                             |                  | Fading           |            | na      |  |  |  |  |    
-|    |                             |                  | Dimmer value     |            | na      |  |  |  |  |
-4A00 | Zeitprogrammaktor           | dummy item       |                  |            |         |test|  |  |  |
+1021 | Dimmer 4x                   | dimmer           | Activate         |            | na      |na|  |  |  |    
+|    |                             |                  | Fading           |            | na      |na|  |  |  |    
+|    |                             |                  | Dimmer value     |            | na      |na|  |  |  |    
+901C | Dimmer 4x                   | dimmer           | Activate         |            | na      |na|  |  |  |    
+|    |                             |                  | Fading           |            | na      |na|  |  |  |    
+|    |                             |                  | Dimmer value     |            | na      |na|  |  |  |    
+9017 | Dimmer 1x                   | dimmer           | Activate         |            | na      |na|  |  |  |    
+|    |                             |                  | Fading           |            | na      |na|  |  |  |    
+|    |                             |                  | Dimmer value     |            | na      |na|  |  |  |    
+9019 | Dimmer 2/1                  | dimmer           | Activate         |            | na      |na|  |  |  |    
+|    |                             |                  | Fading           |            | na      |na|  |  |  |    
+|    |                             |                  | Dimmer value     |            | na      |na|  |  |  |    
+10C0 | Hue dimmer                  | dimmer           | Activate         |            | na      |na|  |  |  |    
+|    |                             |                  | Fading           |            | na      |na|  |  |  |    
+|    |                             |                  | Dimmer value     |            | na      |na|  |  |  |
+4A00 | Zeitprogrammaktor           | _dummy item_     |                  |            |         |test|  |  |  |
+1012 |SysAP Kommunikationsinterface| _dummy item_     |Just added for completeness |            |         |test|  |  |  |
+FFFF | SysAP.                      | _dummy item_     | Just added for completeness |            |         |test|  |  |  |
+4A01 | Benachrichtigungsaktor      | _dummy item_     |                  |            |         |test|  |  |  |
+100A | Bewegungsmelder/Schaltaktor 1-fach| switch (?) _dummy item_|                  |            |         |test|  |  |  |
+1038 | free@homeTouch 7            | [Touchpad](https://www.busch-jaeger.de/produkte/systeme/busch-free-at-home/busch-freehomepanel/) _dummy item_ |                  |            |         |test|  |  |  |
+B004 | Fußboden_Heizungsaktor 12-fach, REG | underfloor-heating _dummy item_ |                  |            |         |test|  |  |  |
+100C | Sensor/ Schaltaktor 1/1-fach_Sensor/ Schaltaktor 1/1-fach | _dummy item_     |                  |            |         |test|  |  |  |
+1010 | Sensor/ Schaltaktor 2/2-fach_Sensor/ Schaltaktor 2/2-fach | _dummy item_     |                  |            |         |test|  |  |  |
+4A00 | Zeitprogrammaktor           | _dummy item_     |                  |            |         |test|  |  |  |
