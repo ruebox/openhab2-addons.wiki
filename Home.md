@@ -26,9 +26,9 @@ B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |      
 900C | Schaltaktor 1-fach          | switch           | Switch           |            | na      |  |  |  |  |       
 9010 | Schaltaktor 2-fach          | switch           | Switch           |            | na      |  |  |  |  |        
 4000 | Schaltgruppe                | switch           | Switch           |            | na      |OK|  |  |  |       
-1004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |  |  |  |  |    
-|    |                             |                  | Switch on/off    |            | na      |  |  |  |  |    
-|    |                             |                  | Switch eco       |            | na      |  |  |  |  |    
+1004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |OK, but when you type in 19,5 it is correctly transmitted but OpenHAB shows 20 instead of 19,5|  |  |  |    
+|    |                             |                  | Switch on/off    |            | na      |OK|  |  |  |    
+|    |                             |                  | Switch eco       |            | na      |OK|  |  |  |    
 9004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |  |  |  |  |    
 |    |                             |                  | Switch on/off    |            | na      |  |  |  |  |   
 |    |                             |                  | Switch eco       |            | na      |  |  |  |  |   
