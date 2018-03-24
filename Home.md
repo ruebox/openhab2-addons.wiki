@@ -6,8 +6,11 @@ If you are not listed please add your name.
 
 Possible values:
 * OK: Working as expected (no feedback from freeAtHome supported right now)
-* NOK: Please add an issue and provide the name of the thing that is not working
+* NOK: Please add an issue and provide the name of the thing that is not working. The deviceID is encoded within the thing name.
 * na: not applicable as can not be tested
+
+Thanks a lot for your support.
+Best
 
 DeviceId     | Description         | thing type       |channel           |            |  ruebox | ?
 ------------ | -------------       | ---              |---               | ---        | ---     |  --- 
