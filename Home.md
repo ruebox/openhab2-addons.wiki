@@ -25,7 +25,7 @@ B002 | Schaltaktor 4-fach,16A, REG | switch           | Switch           |      
 B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |            | #15     |  |  |  |  |           
 900C | Schaltaktor 1-fach          | switch           | Switch           |            | na      |  |  |  |  |       
 9010 | Schaltaktor 2-fach          | switch           | Switch           |            | na      |  |  |  |  |        
-4000 | Schaltgruppe                | switch           | Switch           |            | na      |  |  |  |  |       
+4000 | Schaltgruppe                | switch           | Switch           |            | na      |OK  |  |  |  |       
 1004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |  |  |  |  |    
 |    |                             |                  | Switch on/off    |            | na      |  |  |  |  |    
 |    |                             |                  | Switch eco       |            | na      |  |  |  |  |    
