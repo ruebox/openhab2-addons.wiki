@@ -9,9 +9,9 @@ Possible values:
 * NOK: Please add an issue and provide the name of the thing that is not working
 * na: not applicable as can not be tested
 
-DeviceId     | Description         | thing type       |channel           |            |  ruebox | lassem
+DeviceId     | Description         | thing type       |channel           |            |  ruebox | ?
 ------------ | -------------       | ---              |---               | ---        | ---     |  --- 
-B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |            | OK      | ? | 
+B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |            | OK      |  | 
 |    |                             |                  | Shutter complete |            | OK      |  | 
 1013 | Jalousieaktor 1-fach, REG   | raffstore        | Shutter stepwise |            | na      |  |      
 |    |                             |                  | Shutter complete |            | na      |  | 
@@ -23,9 +23,29 @@ B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |      
 900C | Schaltaktor 1-fach          | switch           | Switch           |            | na      |  |      
 9010 | Schaltaktor 2-fach          | switch           | Switch           |            | na      |  |       
 4000 | Schaltgruppe                | switch           | Switch           |            | na      |  |      
-4000 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |  |   
+1004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |  |   
 |    |                             |                  | Switch on/off    |            | na      |  |   
 |    |                             |                  | Switch eco       |            | na      |  |   
+9004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |  |   
+|    |                             |                  | Switch on/off    |            | na      |  |   
+|    |                             |                  | Switch eco       |            | na      |  |   
+4800 | Szene                       | scene            | Switch on/off    |            | OK      |  |      
+101C | Dimmer 4x                   | dimmer           | Activate         |            | na      |  |   
+|    |                             |                  | Fading           |            | na      |  |   
+|    |                             |                  | Dimmer value     |            | na      |  |   
+1021 | Dimmer 4x                   | dimmer           | Activate         |            | na      |  |   
+|    |                             |                  | Fading           |            | na      |  |   
+|    |                             |                  | Dimmer value     |            | na      |  |   
+901C | Dimmer 4x                   | dimmer           | Activate         |            | na      |  |   
+|    |                             |                  | Fading           |            | na      |  |   
+|    |                             |                  | Dimmer value     |            | na      |  |   
+9017 | Dimmer 1x                   | dimmer           | Activate         |            | na      |  |   
+|    |                             |                  | Fading           |            | na      |  |   
+|    |                             |                  | Dimmer value     |            | na      |  |   
+9019 | Dimmer 2/1                  | dimmer           | Activate         |            | na      |  |   
+|    |                             |                  | Fading           |            | na      |  |   
+|    |                             |                  | Dimmer value     |            | na      |  |   
+10C0 | Hue dimmer                  | dimmer           | Activate         |            | na      |  |   
+|    |                             |                  | Fading           |            | na      |  |   
+|    |                             |                  | Dimmer value     |            | na      |  |   
 
-
- |  | ch |  |  | 
