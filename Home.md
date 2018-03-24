@@ -18,7 +18,7 @@ B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |      
 |    |                             |                  | Shutter complete |            | OK      |  |  |  |  |  
 1013 | Jalousieaktor 1-fach, REG   | raffstore        | Shutter stepwise |            | na      |  |  |  |  |       
 |    |                             |                  | Shutter complete |            | na      |  |  |  |  |  
-4001 | Jalousiegruppe              | raffstore        | Shutter stepwise |            | OK      |NOK Up:Down works, but not stop|  |  |  |       
+4001 | Jalousiegruppe              | raffstore        | Shutter stepwise |            | OK      |NOK Up:Down works, but STOP doesn't|  |  |  |       
 |    |                             |                  | Shutter complete |            | OK      |OK|  |  |  | 
 1014 | Hue Schaltaktor             | switch           | Switch           |            | na      |  |  |  |  |       
 B002 | Schaltaktor 4-fach,16A, REG | switch           | Switch           |            | na      |  |  |  |  |       
