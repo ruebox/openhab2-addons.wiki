@@ -26,7 +26,7 @@ B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |      
 1014 | Hue Schaltaktor             | switch           | Switch           |            | na      |na|  |  |  |       
 B002 | Schaltaktor 4-fach,16A, REG | switch           | Switch           |            | na      |na|  |  |  |       
 B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |            | #15     |test|  |  |  |           
-900C | Schaltaktor 1-fach          | switch           | Switch           |            | na      |na|  |OK |  |       
+900C | Schaltaktor 1-fach          | switch           | Switch           |            | na      |na|OK |  |  |       
 9010 | Schaltaktor 2-fach          | switch           | Switch           |            | na      |na|  |  |  |        
 4000 | Schaltgruppe                | switch           | Switch           |            | na      |OK|  |  |  |       
 1004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |OK, but when you type in 19,5 it is correctly transmitted but OpenHAB shows 20 instead of 19,5|  |  |  |    
@@ -64,3 +64,5 @@ B004 | Fußboden_Heizungsaktor 12-fach, REG | underfloor-heating _dummy item_ | 
 100C | Sensor/ Schaltaktor 1/1-fach_Sensor/ Schaltaktor 1/1-fach | _dummy item_     |                  |            |         |test|  |  |  |
 1010 | Sensor/ Schaltaktor 2/2-fach_Sensor/ Schaltaktor 2/2-fach | _dummy item_     |                  |            |         |test|  |  |  |
 4A00 | Zeitprogrammaktor           | _dummy item_     |                  |            |         |test|  |  |  |
+9008 | Motion sensor           | ?     |                  |            |         | |test|Do we need it?  |  |
+900A | Motion sensor, Schaltaktor | ?     |                  |            |         | |test|Do we need it?  |  |
