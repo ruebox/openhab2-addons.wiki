@@ -34,7 +34,7 @@ B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |      
 1004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |OK, but when you type in 19,5 it is correctly transmitted but OpenHAB shows 20 instead of 19,5|  |  |  |    
 |    |                             |                  | Switch on/off    |            | na      |OK|  |  |  |    
 |    |                             |                  | Switch eco       |            | na      |OK|  |  |  |    
-9004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |na|  |  |  |    
+9004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |na|OK|  |  |    
 |    |                             |                  | Switch on/off    |            | na      |na|  |  |  |   
 |    |                             |                  | Switch eco       |            | na      |na|  |  |  |   
 4800 | Szene                       | scene            | Switch on/off    |            | OK      |OK|  |  |  |       
