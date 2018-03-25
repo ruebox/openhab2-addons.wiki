@@ -35,8 +35,8 @@ B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |      
 |    |                             |                  | Switch on/off    |            | na      |OK|  |  |  |    
 |    |                             |                  | Switch eco       |            | na      |OK|  |  |  |    
 9004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |na|OK|  |  |    
-|    |                             |                  | Switch on/off    |            | na      |na|  |  |  |   
-|    |                             |                  | Switch eco       |            | na      |na|  |  |  |   
+|    |                             |                  | Switch on/off    |            | na      |na|OK|  |  |   
+|    |                             |                  | Switch eco       |            | na      |na|OK|  |  |   
 4800 | Szene                       | scene            | Switch on/off    |            | OK      |OK|  |  |  |       
 101C | Dimmer 4x                   | dimmer           | Activate         |            | na      |OK|  |  |  |    
 |    |                             |                  | Fading           |            | na      |OK|  |  |  |    
