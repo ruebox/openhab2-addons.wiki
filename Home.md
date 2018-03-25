@@ -50,7 +50,7 @@ B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |      
 9017 | Dimmer 1x                   | dimmer           | Activate         |            | na      |na|  |  |  |    
 |    |                             |                  | Fading           |            | na      |na|  |  |  |    
 |    |                             |                  | Dimmer value     |            | na      |na|  |  |  |    
-9019 | Dimmer 2/1                  | dimmer           | Activate         |            | na      |na|  |  |  |    
+9019 | Dimmer 2/1                  | dimmer           | Activate         |            | na      |na|OK|  |  |    
 |    |                             |                  | Fading           |            | na      |na|  |  |  |    
 |    |                             |                  | Dimmer value     |            | na      |na|  |  |  |    
 10C0 | Hue dimmer                  | dimmer           | Activate         |            | na      |na|  |  |  |    
