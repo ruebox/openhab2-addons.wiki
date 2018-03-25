@@ -13,7 +13,7 @@ Possible values:
 Thanks a lot for your support.
 Best
 
-DeviceId     | Description         | thing type       |channel           |            |  ruebox |lucurus |? |? |? |
+DeviceId     | Description         | thing type       |channel           |            |  ruebox |lucurus |lassem |? |? |
 ------------ | -------------       | ---              |---               | ---        | ---     | -| -| -| -| 
 B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |            | OK      |NOK Up:Down works, but STOP doesn't, maybe because I have a roller shutter, not window blind|  |  |  |  
 |    |                             |                  | Shutter complete |            | OK      |OK|  |  |  |  
@@ -26,7 +26,7 @@ B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |      
 1014 | Hue Schaltaktor             | switch           | Switch           |            | na      |na|  |  |  |       
 B002 | Schaltaktor 4-fach,16A, REG | switch           | Switch           |            | na      |na|  |  |  |       
 B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |            | #15     |test|  |  |  |           
-900C | Schaltaktor 1-fach          | switch           | Switch           |            | na      |na|  |  |  |       
+900C | Schaltaktor 1-fach          | switch           | Switch           |            | na      |na|  |OK |  |       
 9010 | Schaltaktor 2-fach          | switch           | Switch           |            | na      |na|  |  |  |        
 4000 | Schaltgruppe                | switch           | Switch           |            | na      |OK|  |  |  |       
 1004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |OK, but when you type in 19,5 it is correctly transmitted but OpenHAB shows 20 instead of 19,5|  |  |  |    
