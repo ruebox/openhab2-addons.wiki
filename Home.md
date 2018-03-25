@@ -20,9 +20,9 @@ B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |      
 1013 | Jalousieaktor 1-fach, REG   | raffstore        | Shutter stepwise |            | na      |na|  |  |  |       
 |    |                             |                  | Shutter complete |            | OK      |OK|  |  |  |  
 9013 | Jalousieaktor 1-fach, REG   | raffstore        | Shutter stepwise |            |         |  |  |  |  |  
-|    |                             |                  | Shutter complete |            | OK      |OK|  |  |  |       
-9015 | Jalousieaktor 2-fach, REG   | raffstore        | Shutter stepwise |            |         |  |  |  |  |       
-|    |                             |                  | Shutter complete |            | na      |na|  |  |  |  
+|    |                             |                  | Shutter complete |            | OK      |OK|OK|  |  |       
+9015 | Jalousieaktor 2-fach, REG   | raffstore        | Shutter stepwise |            |         |  |How is it supposed to work? Seems to behave as `complete`  |  |  |       
+|    |                             |                  | Shutter complete |            | na      |na|OK|  |  |  
 4001 | Jalousiegruppe              | raffstore        | Shutter stepwise |            | OK      |NOK Up:Down works, but STOP doesn't, maybe because I have a roller shutter, not window blind|  |  |  |       
 |    |                             |                  | Shutter complete |            | OK      |OK|  |  |  | 
 1014 | Hue Schaltaktor             | switch           | Switch           |            | na      |na|  |  |  |       
