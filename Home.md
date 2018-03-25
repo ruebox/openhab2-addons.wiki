@@ -18,7 +18,9 @@ DeviceId     | Description         | thing type       |channel           |      
 B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |            | OK      |NOK Up:Down works, but STOP doesn't, maybe because I have a roller shutter, not window blind|  |  |  |  
 |    |                             |                  | Shutter complete |            | OK      |OK|  |  |  |  
 1013 | Jalousieaktor 1-fach, REG   | raffstore        | Shutter stepwise |            | na      |na|  |  |  |       
-9013 | Jalousieaktor 1-fach, REG   | raffstore        | Shutter stepwise |            |         |  |  |  |  |       
+|    |                             |                  | Shutter complete |            | OK      |OK|  |  |  |  
+9013 | Jalousieaktor 1-fach, REG   | raffstore        | Shutter stepwise |            |         |  |  |  |  |  
+|    |                             |                  | Shutter complete |            | OK      |OK|  |  |  |       
 9015 | Jalousieaktor 2-fach, REG   | raffstore        | Shutter stepwise |            |         |  |  |  |  |       
 |    |                             |                  | Shutter complete |            | na      |na|  |  |  |  
 4001 | Jalousiegruppe              | raffstore        | Shutter stepwise |            | OK      |NOK Up:Down works, but STOP doesn't, maybe because I have a roller shutter, not window blind|  |  |  |       
