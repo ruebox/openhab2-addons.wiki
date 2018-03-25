@@ -26,7 +26,7 @@ B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |      
 4001 | Jalousiegruppe              | raffstore        | Shutter stepwise |            | OK      |NOK Up:Down works, but STOP doesn't, maybe because I have a roller shutter, not window blind|  |  |  |       
 |    |                             |                  | Shutter complete |            | OK      |OK|  |  |  | 
 1014 | Hue Schaltaktor             | switch           | Switch           |            | na      |na|  |  |  |       
-B002 | Schaltaktor 4-fach,16A, REG | switch           | Switch           |            | na      |na|  |  |  |       
+B002 | Schaltaktor 4-fach,16A, REG | switch           | Switch           |            | na      |na|OK|  |  |       
 B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |            | #15     |test|  |  |  |           
 900C | Schaltaktor 1-fach          | switch           | Switch           |            | na      |na|OK |  |  |       
 9010 | Schaltaktor 2-fach          | switch           | Switch           |            | na      |na|  |  |  |        
