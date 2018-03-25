@@ -29,7 +29,7 @@ B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |      
 B002 | Schaltaktor 4-fach,16A, REG | switch           | Switch           |            | na      |na|OK|  |  |       
 B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |            | #15     |test|  |  |  |           
 900C | Schaltaktor 1-fach          | switch           | Switch           |            | na      |na|OK |  |  |       
-9010 | Schaltaktor 2-fach          | switch           | Switch           |            | na      |na|  |  |  |        
+9010 | Schaltaktor 2-fach          | switch           | Switch           |            | na      |na|OK|  |  |        
 4000 | Schaltgruppe                | switch           | Switch           |            | na      |OK|  |  |  |       
 1004 | Raumtemperaturregler        | thermostat       | Target temp      |            | na      |OK, but when you type in 19,5 it is correctly transmitted but OpenHAB shows 20 instead of 19,5|  |  |  |    
 |    |                             |                  | Switch on/off    |            | na      |OK|  |  |  |    
