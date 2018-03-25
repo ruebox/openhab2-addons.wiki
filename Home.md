@@ -44,9 +44,9 @@ B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |      
 1021 | Dimmer 4x                   | dimmer           | Activate         |            | na      |na|  |  |  |    
 |    |                             |                  | Fading           |            | na      |na|  |  |  |    
 |    |                             |                  | Dimmer value     |            | na      |na|  |  |  |    
-901C | Dimmer 4x                   | dimmer           | Activate         |            | na      |na|  |  |  |    
-|    |                             |                  | Fading           |            | na      |na|  |  |  |    
-|    |                             |                  | Dimmer value     |            | na      |na|  |  |  |    
+901C | Dimmer 4x                   | dimmer           | Activate         |            | na      |na|OK|  |  |    
+|    |                             |                  | Fading           |            | na      |na|OK|  |  |    
+|    |                             |                  | Dimmer value     |            | na      |na|OK|  |  |    
 9017 | Dimmer 1x                   | dimmer           | Activate         |            | na      |na|  |  |  |    
 |    |                             |                  | Fading           |            | na      |na|  |  |  |    
 |    |                             |                  | Dimmer value     |            | na      |na|  |  |  |    
