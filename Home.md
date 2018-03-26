@@ -27,7 +27,7 @@ B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |      
 |    |                             |                  | Shutter complete |            | OK      |OK|  |  |  | 
 1014 | Hue Schaltaktor             | switch           | Switch           |            | na      |na|  |  |  |       
 B002 | Schaltaktor 4-fach,16A, REG | switch           | Switch           |            | na      |na|OK|  |  |       
-B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |            | #15     |test|  |  |  |           
+B008 | Schaltaktor 8-fach,16A, REG | switch           | Switch           |            |      |OK|  |  |  |           
 900C | Schaltaktor 1-fach          | switch           | Switch           |            | na      |na|OK |  |  |       
 9010 | Schaltaktor 2-fach          | switch           | Switch           |            | na      |na|OK|  |  |        
 4000 | Schaltgruppe                | switch           | Switch           |            | na      |OK|  |  |  |       
