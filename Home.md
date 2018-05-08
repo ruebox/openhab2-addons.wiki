@@ -13,7 +13,7 @@ Possible values:
 Thanks a lot for your support.
 Best
 
-DeviceId     | Description         | thing type       |channel           |            |  ruebox |lucurus |lassem |? | xlrx |The Spirit|
+DeviceId     | Description         | thing type       |channel           |            |  ruebox |lucurus |lassem |? | xlrx |The Spirit|Salve87|
 ------------ | -------------       | ---              |---               | ---        | ---     | -| -| -| -| -|
 B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |            | OK      |NOK Up:Down works, but STOP doesn't, maybe because I have a roller shutter, not window blind|  |  | na |  |
 |    |                             |                  | Shutter complete |            | OK      |OK|  |  | na |  |
