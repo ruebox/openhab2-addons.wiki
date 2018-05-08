@@ -13,7 +13,7 @@ Possible values:
 Thanks a lot for your support.
 Best
 
-DeviceId     | Description         | thing type       |channel           |            |  ruebox |lucurus |lassem |? | xlrx |The Spirit|Salve87|
+DeviceId     | Description         | thing type       |channel           |            |  ruebox |lucurus |lassem |? | xlrx |The Spirit|
 ------------ | -------------       | ---              |---               | ---        | ---     | -| -| -| -| -|
 B001 | Jalousieaktor 4-fach, REG   | raffstore        | Shutter stepwise |            | OK      |NOK Up:Down works, but STOP doesn't, maybe because I have a roller shutter, not window blind|  |  | na |  |
 |    |                             |                  | Shutter complete |            | OK      |OK|  |  | na |  |
@@ -71,4 +71,3 @@ B004 | Fußboden_Heizungsaktor 12-fach, REG | underfloor-heating _dummy item_ | 
 4A00 | Zeitprogrammaktor           | _dummy item_     |                  |            |         |test|  |  |  ||
 9008 | Motion sensor           | ?     |                  |            |         | |test|Do we need it?  |  ||
 900A | Motion sensor, Schaltaktor | ?     |                  |            |         | |test|Do we need it?  |  ||
-101D | Wetterstation |_dummy item_   |                  |            |         | ||  |  ||Test|
